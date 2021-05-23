@@ -1,4 +1,4 @@
-# Materiais e Métodos Utilizados No projeto
+# Materiais Utilizados No projeto
 
 * ## Node Mcu
 
