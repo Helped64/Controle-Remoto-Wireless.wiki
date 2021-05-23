@@ -1,11 +1,11 @@
-**Wiki**
+** Wiki **
 
-*[Home](https://github.com/Helped64/Controle-Remoto-Wireless/wiki)
+* [Home](https://github.com/Helped64/Controle-Remoto-Wireless/wiki)
 
-**Paginas da Wiki**
+** Paginas da Wiki **
 
-*[Diagramas do Projeto](https://github.com/Helped64/Controle-Remoto-Wireless/wiki/Diagramas-Do-Projeto)
+* [Diagramas do Projeto](https://github.com/Helped64/Controle-Remoto-Wireless/wiki/Diagramas-Do-Projeto)
 
-*[Materiais](https://github.com/Helped64/Controle-Remoto-Wireless/wiki/Materiais)
+* [Materiais](https://github.com/Helped64/Controle-Remoto-Wireless/wiki/Materiais)
 
-*[Softwares](https://github.com/Helped64/Controle-Remoto-Wireless/wiki/Softwares)
+* [Softwares](https://github.com/Helped64/Controle-Remoto-Wireless/wiki/Softwares)
