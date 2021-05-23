@@ -10,7 +10,7 @@
 
 * Cabo Micro Usb Tipo-B
 
-![Node Mcu](https://a-static.mlcdn.com.br/1500x1500/cabo-micro-usb-12m-easy-mobile cbmicro1mgr/magazineluiza/040416600/20ef8895bf5560689491032e78a973fc.jpg)
+![Cabo Micro Usb](https://a-static.mlcdn.com.br/1500x1500/cabo-micro-usb-12m-easy-mobile-cbmicro1mgr/magazineluiza/040416600/20ef8895bf5560689491032e78a973fc.jpg)
 
 * Node Mcu
 
