@@ -4,4 +4,4 @@
 
 **Materiais e Métodos Utilizados No projeto**
 
-* ![Node Mcu](https://www.curtocircuito.com.br/pub/media/catalog/product/cache/72ec8770cbd5f2a6c38b949defa71f0d/n/o/nodemcu_ch340-1.jpg)
+* [Node Mcu](https://www.curtocircuito.com.br/pub/media/catalog/product/cache/72ec8770cbd5f2a6c38b949defa71f0d/n/o/nodemcu_ch340-1.jpg)
